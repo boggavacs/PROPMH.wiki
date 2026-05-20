@@ -1,1 +1,1 @@
-Welcome to the propmh wiki!
+[propmh kick start guide](Home)
