@@ -1,11 +1,2 @@
-### Tenant Management
-* Handling inquiries, showings, and tenant onboarding
-* Managing tenant communication
-* Enforcing lease terms
-* Handling complaints and disputes
-
-### Lease Management
-* Handling inquiries, showings, and tenant onboarding
-* Managing tenant communication
-* Enforcing lease terms
-* Handling complaints and disputes
+ * [Tenant Management](https://github.com/boggavacs/propmh/wiki/Kickstart-Guide#tenant-management)
+ * [Lease Management](https://github.com/boggavacs/propmh/wiki/Kickstart-Guide#tenant-management)
