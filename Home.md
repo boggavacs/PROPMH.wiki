@@ -1,6 +1,11 @@
 
-## PROPMH Documentation
+## PROPMH Documentation:
 - [Kickstart Guide](https://github.com/boggavacs/propmh/wiki/Kickstart-Guide)
+
+## Security Tools:
+- [OpenVAS — scanning + reporting](url)
+- [OSV-Scanner - SCA (Software Composition Analysis)](url)
+
 
 ## Task List
 - [Q1](https://github.com/boggavacs/propmh/wiki/Q1-Task-List)
