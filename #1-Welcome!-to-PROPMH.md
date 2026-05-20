@@ -7,7 +7,7 @@
 - [OSV-Scanner - SCA (Software Composition Analysis)](url)
 
 ## Architecture docs:
-- [API](url)
+- [API](https://github.com/boggavacs/propmh/wiki/api)
 
 ## Task List
 - [Q1](https://github.com/boggavacs/propmh/wiki/Q1-Task-List)
